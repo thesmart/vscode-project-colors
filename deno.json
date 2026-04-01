@@ -5,7 +5,9 @@
     "check": "deno lint && deno check **/*.ts",
     "generate": "deno run --allow-read=./ --allow-write=./ --allow-env --allow-net --allow-sys main.ts generate assets/colors.json",
     "lookup": "deno run --allow-read=./ --allow-env --allow-net --allow-sys main.ts lookup assets/color-palettes.json",
-    "print": "deno run --allow-read=./ --allow-env --allow-net --allow-sys main.ts print assets/color-palettes.json"
+    "print": "deno run --allow-read=./ --allow-env --allow-net --allow-sys main.ts print assets/color-palettes.json",
+    "compile": "deno compile --allow-read --allow-env --allow-net --allow-sys --include assets/color-palettes.json --output code-color lookup.ts",
+    "install": "deno task compile && ln -sf \"$(pwd)/code-color\" \"$HOME/.local/bin/code-color\""
   },
   "imports": {
     "@std/assert": "jsr:@std/assert@1",

@@ -210,7 +210,7 @@ async function runPrint(palettesPath: string): Promise<void> {
  * @param print - When true, render the palette as ANSI color bars.
  * @throws If the file cannot be read or parsed.
  */
-async function runLookup(palettesPath: string, input: string, print: boolean): Promise<void> {
+export async function runLookup(palettesPath: string, input: string, print: boolean): Promise<void> {
   const resolved = input === "random" ? crypto.randomUUID() : input;
   const text = await Deno.readTextFile(palettesPath);
   const palettes: ColorPalette[] = JSON.parse(text);
