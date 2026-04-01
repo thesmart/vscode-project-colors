@@ -1,0 +1,723 @@
+[
+  {
+    "name": "MediumVioletRed",
+    "activeBackground": "#c71585",
+    "activeForeground": "#ffecf9",
+    "inactiveBackground": "#7f6973",
+    "inactiveForeground": "#fdf0f6"
+  },
+  {
+    "name": "DeepPink",
+    "activeBackground": "#ff1493",
+    "activeForeground": "#261119",
+    "inactiveBackground": "#957982",
+    "inactiveForeground": "#1f1518"
+  },
+  {
+    "name": "PaleVioletRed",
+    "activeBackground": "#db7093",
+    "activeForeground": "#251218",
+    "inactiveBackground": "#938387",
+    "inactiveForeground": "#241e20"
+  },
+  {
+    "name": "HotPink",
+    "activeBackground": "#ff69b4",
+    "activeForeground": "#25111a",
+    "inactiveBackground": "#9f8992",
+    "inactiveForeground": "#2e2529"
+  },
+  {
+    "name": "LightPink",
+    "activeBackground": "#ffb6c1",
+    "activeForeground": "#211416",
+    "inactiveBackground": "#b0a5a6",
+    "inactiveForeground": "#3d3839"
+  },
+  {
+    "name": "Pink",
+    "activeBackground": "#ffc0cb",
+    "activeForeground": "#201517",
+    "inactiveBackground": "#b3a9ab",
+    "inactiveForeground": "#413d3d"
+  },
+  {
+    "name": "DarkRed",
+    "activeBackground": "#8b0000",
+    "activeForeground": "#ffede5",
+    "inactiveBackground": "#67524d",
+    "inactiveForeground": "#d6c9c6"
+  },
+  {
+    "name": "Red",
+    "activeBackground": "#ff0000",
+    "activeForeground": "#000000",
+    "inactiveBackground": "#96746b",
+    "inactiveForeground": "#1b0903"
+  },
+  {
+    "name": "Firebrick",
+    "activeBackground": "#b22222",
+    "activeForeground": "#ffede7",
+    "inactiveBackground": "#78625e",
+    "inactiveForeground": "#f3e5e3"
+  },
+  {
+    "name": "Crimson",
+    "activeBackground": "#dc143c",
+    "activeForeground": "#ffffff",
+    "inactiveBackground": "#886c6a",
+    "inactiveForeground": "#fffbfa"
+  },
+  {
+    "name": "IndianRed",
+    "activeBackground": "#cd5c5c",
+    "activeForeground": "#000000",
+    "inactiveBackground": "#8a7877",
+    "inactiveForeground": "#150c0b"
+  },
+  {
+    "name": "LightCoral",
+    "activeBackground": "#f08080",
+    "activeForeground": "#271211",
+    "inactiveBackground": "#9d8c8b",
+    "inactiveForeground": "#2d2626"
+  },
+  {
+    "name": "Salmon",
+    "activeBackground": "#fa8072",
+    "activeForeground": "#27120e",
+    "inactiveBackground": "#a18d8a",
+    "inactiveForeground": "#2e2625"
+  },
+  {
+    "name": "DarkSalmon",
+    "activeBackground": "#e9967a",
+    "activeForeground": "#24140c",
+    "inactiveBackground": "#a0938e",
+    "inactiveForeground": "#302b29"
+  },
+  {
+    "name": "LightSalmon",
+    "activeBackground": "#ffa07a",
+    "activeForeground": "#251309",
+    "inactiveBackground": "#aa9a94",
+    "inactiveForeground": "#3a3331"
+  },
+  {
+    "name": "OrangeRed",
+    "activeBackground": "#ff4500",
+    "activeForeground": "#261309",
+    "inactiveBackground": "#9a7c71",
+    "inactiveForeground": "#211510"
+  },
+  {
+    "name": "Tomato",
+    "activeBackground": "#ff6347",
+    "activeForeground": "#26120b",
+    "inactiveBackground": "#9e847e",
+    "inactiveForeground": "#271d1b"
+  },
+  {
+    "name": "DarkOrange",
+    "activeBackground": "#ff8c00",
+    "activeForeground": "#231403",
+    "inactiveBackground": "#a79181",
+    "inactiveForeground": "#332a24"
+  },
+  {
+    "name": "Coral",
+    "activeBackground": "#ff7f50",
+    "activeForeground": "#261308",
+    "inactiveBackground": "#a38d85",
+    "inactiveForeground": "#2f2623"
+  },
+  {
+    "name": "Orange",
+    "activeBackground": "#ffa500",
+    "activeForeground": "#221501",
+    "inactiveBackground": "#ad9b89",
+    "inactiveForeground": "#3b332c"
+  },
+  {
+    "name": "DarkKhaki",
+    "activeBackground": "#bdb76b",
+    "activeForeground": "#1a1805",
+    "inactiveBackground": "#9d9b91",
+    "inactiveForeground": "#31302c"
+  },
+  {
+    "name": "Gold",
+    "activeBackground": "#ffd700",
+    "activeForeground": "#1e1700",
+    "inactiveBackground": "#bab099",
+    "inactiveForeground": "#464238"
+  },
+  {
+    "name": "Khaki",
+    "activeBackground": "#f0e68c",
+    "activeForeground": "#1b1802",
+    "inactiveBackground": "#b9b7aa",
+    "inactiveForeground": "#484741"
+  },
+  {
+    "name": "PeachPuff",
+    "activeBackground": "#ffdab9",
+    "activeForeground": "#1d1610",
+    "inactiveBackground": "#bab4af",
+    "inactiveForeground": "#494644"
+  },
+  {
+    "name": "Yellow",
+    "activeBackground": "#ffff00",
+    "activeForeground": "#1b1801",
+    "inactiveBackground": "#c6c3a7",
+    "inactiveForeground": "#525045"
+  },
+  {
+    "name": "PaleGoldenrod",
+    "activeBackground": "#eee8aa",
+    "activeForeground": "#1a180a",
+    "inactiveBackground": "#b9b8af",
+    "inactiveForeground": "#474743"
+  },
+  {
+    "name": "Moccasin",
+    "activeBackground": "#ffe4b5",
+    "activeForeground": "#1c170d",
+    "inactiveBackground": "#bdb8b1",
+    "inactiveForeground": "#484644"
+  },
+  {
+    "name": "PapayaWhip",
+    "activeBackground": "#ffefd5",
+    "activeForeground": "#1a1712",
+    "inactiveBackground": "#c0beba",
+    "inactiveForeground": "#4c4b4a"
+  },
+  {
+    "name": "LightGoldenrodYellow",
+    "activeBackground": "#fafad2",
+    "activeForeground": "#181810",
+    "inactiveBackground": "#c3c2bd",
+    "inactiveForeground": "#50504e"
+  },
+  {
+    "name": "Maroon",
+    "activeBackground": "#800000",
+    "activeForeground": "#ffede6",
+    "inactiveBackground": "#624f4a",
+    "inactiveForeground": "#d0c4c1"
+  },
+  {
+    "name": "Brown",
+    "activeBackground": "#a52a2a",
+    "activeForeground": "#ffece8",
+    "inactiveBackground": "#74605d",
+    "inactiveForeground": "#ece0de"
+  },
+  {
+    "name": "SaddleBrown",
+    "activeBackground": "#8b4513",
+    "activeForeground": "#ffefe0",
+    "inactiveBackground": "#6f625a",
+    "inactiveForeground": "#e9e1dd"
+  },
+  {
+    "name": "Sienna",
+    "activeBackground": "#a0522d",
+    "activeForeground": "#ffeee3",
+    "inactiveBackground": "#796b65",
+    "inactiveForeground": "#faf2ee"
+  },
+  {
+    "name": "Chocolate",
+    "activeBackground": "#d2691e",
+    "activeForeground": "#241405",
+    "inactiveBackground": "#907c72",
+    "inactiveForeground": "#1d1611"
+  },
+  {
+    "name": "DarkGoldenrod",
+    "activeBackground": "#b8860b",
+    "activeForeground": "#201600",
+    "inactiveBackground": "#8e8475",
+    "inactiveForeground": "#1f1b15"
+  },
+  {
+    "name": "Peru",
+    "activeBackground": "#cd853f",
+    "activeForeground": "#231503",
+    "inactiveBackground": "#94877d",
+    "inactiveForeground": "#241f1b"
+  },
+  {
+    "name": "RosyBrown",
+    "activeBackground": "#bc8f8f",
+    "activeForeground": "#1e1615",
+    "inactiveBackground": "#918a8a",
+    "inactiveForeground": "#262323"
+  },
+  {
+    "name": "Goldenrod",
+    "activeBackground": "#daa520",
+    "activeForeground": "#201600",
+    "inactiveBackground": "#a19685",
+    "inactiveForeground": "#343029"
+  },
+  {
+    "name": "SandyBrown",
+    "activeBackground": "#f4a460",
+    "activeForeground": "#231403",
+    "inactiveBackground": "#a89a90",
+    "inactiveForeground": "#352f2b"
+  },
+  {
+    "name": "Tan",
+    "activeBackground": "#d2b48c",
+    "activeForeground": "#1d170e",
+    "inactiveBackground": "#a29d97",
+    "inactiveForeground": "#363432"
+  },
+  {
+    "name": "Burlywood",
+    "activeBackground": "#deb887",
+    "activeForeground": "#1e160b",
+    "inactiveBackground": "#a6a099",
+    "inactiveForeground": "#373431"
+  },
+  {
+    "name": "Wheat",
+    "activeBackground": "#f5deb3",
+    "activeForeground": "#1b170e",
+    "inactiveBackground": "#b8b4ae",
+    "inactiveForeground": "#484644"
+  },
+  {
+    "name": "NavajoWhite",
+    "activeBackground": "#ffdead",
+    "activeForeground": "#1d170c",
+    "inactiveBackground": "#bbb5ae",
+    "inactiveForeground": "#494643"
+  },
+  {
+    "name": "Bisque",
+    "activeBackground": "#ffe4c4",
+    "activeForeground": "#1c1710",
+    "inactiveBackground": "#bdb9b4",
+    "inactiveForeground": "#484644"
+  },
+  {
+    "name": "Indigo",
+    "activeBackground": "#4b0082",
+    "activeForeground": "#fdefff",
+    "inactiveBackground": "#534859",
+    "inactiveForeground": "#c5bfc8"
+  },
+  {
+    "name": "Purple",
+    "activeBackground": "#800080",
+    "activeForeground": "#ffedff",
+    "inactiveBackground": "#645562",
+    "inactiveForeground": "#d8cfd7"
+  },
+  {
+    "name": "DarkMagenta",
+    "activeBackground": "#8b008b",
+    "activeForeground": "#ffedff",
+    "inactiveBackground": "#685867",
+    "inactiveForeground": "#ded4dd"
+  },
+  {
+    "name": "DarkViolet",
+    "activeBackground": "#9400d3",
+    "activeForeground": "#feefff",
+    "inactiveBackground": "#736279",
+    "inactiveForeground": "#efe5f2"
+  },
+  {
+    "name": "DarkSlateBlue",
+    "activeBackground": "#483d8b",
+    "activeForeground": "#f7f0ff",
+    "inactiveBackground": "#5c5965",
+    "inactiveForeground": "#d8d6dd"
+  },
+  {
+    "name": "BlueViolet",
+    "activeBackground": "#8a2be2",
+    "activeForeground": "#fcefff",
+    "inactiveBackground": "#74667e",
+    "inactiveForeground": "#f3ebf9"
+  },
+  {
+    "name": "DarkOrchid",
+    "activeBackground": "#9932cc",
+    "activeForeground": "#feefff",
+    "inactiveBackground": "#77687c",
+    "inactiveForeground": "#f9f1fc"
+  },
+  {
+    "name": "Fuchsia",
+    "activeBackground": "#ff00ff",
+    "activeForeground": "#211320",
+    "inactiveBackground": "#997f97",
+    "inactiveForeground": "#271c26"
+  },
+  {
+    "name": "Magenta",
+    "activeBackground": "#ff00ff",
+    "activeForeground": "#211320",
+    "inactiveBackground": "#997f97",
+    "inactiveForeground": "#271c26"
+  },
+  {
+    "name": "SlateBlue",
+    "activeBackground": "#6a5acd",
+    "activeForeground": "#f7f0ff",
+    "inactiveBackground": "#726e7e",
+    "inactiveForeground": "#fbf8ff"
+  },
+  {
+    "name": "MediumSlateBlue",
+    "activeBackground": "#7b68ee",
+    "activeForeground": "#000000",
+    "inactiveBackground": "#7d778b",
+    "inactiveForeground": "#100c16"
+  },
+  {
+    "name": "MediumOrchid",
+    "activeBackground": "#ba55d3",
+    "activeForeground": "#1f1322",
+    "inactiveBackground": "#867889",
+    "inactiveForeground": "#130b14"
+  },
+  {
+    "name": "MediumPurple",
+    "activeBackground": "#9370db",
+    "activeForeground": "#1b1524",
+    "inactiveBackground": "#827c8b",
+    "inactiveForeground": "#151219"
+  },
+  {
+    "name": "Orchid",
+    "activeBackground": "#da70d6",
+    "activeForeground": "#211320",
+    "inactiveBackground": "#958694",
+    "inactiveForeground": "#282227"
+  },
+  {
+    "name": "Violet",
+    "activeBackground": "#ee82ee",
+    "activeForeground": "#211320",
+    "inactiveBackground": "#a0919f",
+    "inactiveForeground": "#302a30"
+  },
+  {
+    "name": "Plum",
+    "activeBackground": "#dda0dd",
+    "activeForeground": "#1f141f",
+    "inactiveBackground": "#a199a1",
+    "inactiveForeground": "#332f33"
+  },
+  {
+    "name": "Thistle",
+    "activeBackground": "#d8bfd8",
+    "activeForeground": "#1b161b",
+    "inactiveBackground": "#a8a5a8",
+    "inactiveForeground": "#3a393a"
+  },
+  {
+    "name": "MidnightBlue",
+    "activeBackground": "#191970",
+    "activeForeground": "#f7f0ff",
+    "inactiveBackground": "#484451",
+    "inactiveForeground": "#b7b5bd"
+  },
+  {
+    "name": "Navy",
+    "activeBackground": "#000080",
+    "activeForeground": "#f9f0ff",
+    "inactiveBackground": "#463f50",
+    "inactiveForeground": "#b3afb9"
+  },
+  {
+    "name": "DarkBlue",
+    "activeBackground": "#00008b",
+    "activeForeground": "#f9f0ff",
+    "inactiveBackground": "#484154",
+    "inactiveForeground": "#b3afba"
+  },
+  {
+    "name": "MediumBlue",
+    "activeBackground": "#0000cd",
+    "activeForeground": "#f9f0ff",
+    "inactiveBackground": "#584e68",
+    "inactiveForeground": "#cac4d3"
+  },
+  {
+    "name": "Blue",
+    "activeBackground": "#0000ff",
+    "activeForeground": "#f9f0ff",
+    "inactiveBackground": "#635777",
+    "inactiveForeground": "#dcd4e6"
+  },
+  {
+    "name": "RoyalBlue",
+    "activeBackground": "#4169e1",
+    "activeForeground": "#ffffff",
+    "inactiveBackground": "#727284",
+    "inactiveForeground": "#fffeff"
+  },
+  {
+    "name": "SteelBlue",
+    "activeBackground": "#4682b4",
+    "activeForeground": "#000000",
+    "inactiveBackground": "#757b83",
+    "inactiveForeground": "#0b0e12"
+  },
+  {
+    "name": "DodgerBlue",
+    "activeBackground": "#1e90ff",
+    "activeForeground": "#0f1827",
+    "inactiveBackground": "#808596",
+    "inactiveForeground": "#191b22"
+  },
+  {
+    "name": "DeepSkyBlue",
+    "activeBackground": "#00bfff",
+    "activeForeground": "#021a25",
+    "inactiveBackground": "#8f9ca5",
+    "inactiveForeground": "#2c3135"
+  },
+  {
+    "name": "CornflowerBlue",
+    "activeBackground": "#6495ed",
+    "activeForeground": "#101727",
+    "inactiveBackground": "#858996",
+    "inactiveForeground": "#1e1f25"
+  },
+  {
+    "name": "SkyBlue",
+    "activeBackground": "#87ceeb",
+    "activeForeground": "#0c191e",
+    "inactiveBackground": "#9da6aa",
+    "inactiveForeground": "#363a3b"
+  },
+  {
+    "name": "Teal",
+    "activeBackground": "#008080",
+    "activeForeground": "#ffffff",
+    "inactiveBackground": "#6b7776",
+    "inactiveForeground": "#faffff"
+  },
+  {
+    "name": "DarkCyan",
+    "activeBackground": "#008b8b",
+    "activeForeground": "#000000",
+    "inactiveBackground": "#717d7c",
+    "inactiveForeground": "#08100f"
+  },
+  {
+    "name": "LightSeaGreen",
+    "activeBackground": "#20b2aa",
+    "activeForeground": "#031b19",
+    "inactiveBackground": "#839291",
+    "inactiveForeground": "#232928"
+  },
+  {
+    "name": "CadetBlue",
+    "activeBackground": "#5f9ea0",
+    "activeForeground": "#0e1a1a",
+    "inactiveBackground": "#818a8a",
+    "inactiveForeground": "#1d2020"
+  },
+  {
+    "name": "DarkTurquoise",
+    "activeBackground": "#00ced1",
+    "activeForeground": "#001c1c",
+    "inactiveBackground": "#91a2a2",
+    "inactiveForeground": "#2f3636"
+  },
+  {
+    "name": "MediumTurquoise",
+    "activeBackground": "#48d1cc",
+    "activeForeground": "#021b1a",
+    "inactiveBackground": "#95a4a3",
+    "inactiveForeground": "#303635"
+  },
+  {
+    "name": "Turquoise",
+    "activeBackground": "#40e0d0",
+    "activeForeground": "#001c19",
+    "inactiveBackground": "#9aaba9",
+    "inactiveForeground": "#383f3e"
+  },
+  {
+    "name": "Aqua",
+    "activeBackground": "#00ffff",
+    "activeForeground": "#001c1c",
+    "inactiveBackground": "#a7bcbb",
+    "inactiveForeground": "#404848"
+  },
+  {
+    "name": "Cyan",
+    "activeBackground": "#00ffff",
+    "activeForeground": "#001c1c",
+    "inactiveBackground": "#a7bcbb",
+    "inactiveForeground": "#404848"
+  },
+  {
+    "name": "Aquamarine",
+    "activeBackground": "#7fffd4",
+    "activeForeground": "#021c14",
+    "inactiveBackground": "#adbdb6",
+    "inactiveForeground": "#414845"
+  },
+  {
+    "name": "PaleTurquoise",
+    "activeBackground": "#afeeee",
+    "activeForeground": "#0e1a19",
+    "inactiveBackground": "#afb8b8",
+    "inactiveForeground": "#444747"
+  },
+  {
+    "name": "DarkGreen",
+    "activeBackground": "#006400",
+    "activeForeground": "#e9f8e3",
+    "inactiveBackground": "#5c6558",
+    "inactiveForeground": "#dee4dc"
+  },
+  {
+    "name": "Green",
+    "activeBackground": "#008000",
+    "activeForeground": "#e9f8e3",
+    "inactiveBackground": "#697564",
+    "inactiveForeground": "#f5fbf2"
+  },
+  {
+    "name": "DarkOliveGreen",
+    "activeBackground": "#556b2f",
+    "activeForeground": "#f1f6e5",
+    "inactiveBackground": "#6a6c64",
+    "inactiveForeground": "#edeee9"
+  },
+  {
+    "name": "ForestGreen",
+    "activeBackground": "#228b22",
+    "activeForeground": "#000000",
+    "inactiveBackground": "#6f7b6c",
+    "inactiveForeground": "#010a00"
+  },
+  {
+    "name": "SeaGreen",
+    "activeBackground": "#2e8b57",
+    "activeForeground": "#000000",
+    "inactiveBackground": "#717c74",
+    "inactiveForeground": "#010903"
+  },
+  {
+    "name": "Olive",
+    "activeBackground": "#808000",
+    "activeForeground": "#000000",
+    "inactiveBackground": "#7d7a6b",
+    "inactiveForeground": "#0a0800"
+  },
+  {
+    "name": "OliveDrab",
+    "activeBackground": "#6b8e23",
+    "activeForeground": "#161904",
+    "inactiveBackground": "#7c8071",
+    "inactiveForeground": "#12140d"
+  },
+  {
+    "name": "MediumSeaGreen",
+    "activeBackground": "#3cb371",
+    "activeForeground": "#071b0f",
+    "inactiveBackground": "#849288",
+    "inactiveForeground": "#232925"
+  },
+  {
+    "name": "LimeGreen",
+    "activeBackground": "#32cd32",
+    "activeForeground": "#0f1b09",
+    "inactiveBackground": "#8e9f89",
+    "inactiveForeground": "#2b3229"
+  },
+  {
+    "name": "Lime",
+    "activeBackground": "#00ff00",
+    "activeForeground": "#0f1b08",
+    "inactiveBackground": "#a3b89b",
+    "inactiveForeground": "#3c4538"
+  },
+  {
+    "name": "SpringGreen",
+    "activeBackground": "#00ff7f",
+    "activeForeground": "#0a1b0d",
+    "inactiveBackground": "#a2b9a6",
+    "inactiveForeground": "#3b453d"
+  },
+  {
+    "name": "MediumSpringGreen",
+    "activeBackground": "#00fa9a",
+    "activeForeground": "#071c10",
+    "inactiveBackground": "#a1b7a8",
+    "inactiveForeground": "#3b443e"
+  },
+  {
+    "name": "DarkSeaGreen",
+    "activeBackground": "#8fbc8f",
+    "activeForeground": "#111a11",
+    "inactiveBackground": "#959b94",
+    "inactiveForeground": "#2e312e"
+  },
+  {
+    "name": "MediumAquamarine",
+    "activeBackground": "#66cdaa",
+    "activeForeground": "#071b14",
+    "inactiveBackground": "#95a29c",
+    "inactiveForeground": "#303634"
+  },
+  {
+    "name": "YellowGreen",
+    "activeBackground": "#9acd32",
+    "activeForeground": "#161904",
+    "inactiveBackground": "#9da38e",
+    "inactiveForeground": "#33362d"
+  },
+  {
+    "name": "LawnGreen",
+    "activeBackground": "#7cfc00",
+    "activeForeground": "#121a06",
+    "inactiveBackground": "#aab99c",
+    "inactiveForeground": "#43493d"
+  },
+  {
+    "name": "Chartreuse",
+    "activeBackground": "#7fff00",
+    "activeForeground": "#121a06",
+    "inactiveBackground": "#acbb9e",
+    "inactiveForeground": "#43493d"
+  },
+  {
+    "name": "LightGreen",
+    "activeBackground": "#90ee90",
+    "activeForeground": "#0d1b0b",
+    "inactiveBackground": "#a7b4a6",
+    "inactiveForeground": "#3e443e"
+  },
+  {
+    "name": "GreenYellow",
+    "activeBackground": "#adff2f",
+    "activeForeground": "#151a04",
+    "inactiveBackground": "#b4bda2",
+    "inactiveForeground": "#44483d"
+  },
+  {
+    "name": "PaleGreen",
+    "activeBackground": "#98fb98",
+    "activeForeground": "#0d1b0b",
+    "inactiveBackground": "#aebbac",
+    "inactiveForeground": "#434842"
+  }
+]

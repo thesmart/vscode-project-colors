@@ -1,0 +1,10 @@
+# OS Garbage
+*.DS_Store
+Thumbs.db
+
+# Secrets
+*.env
+
+# Project
+coverage/
+.agents/skills/**/
